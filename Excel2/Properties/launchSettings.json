@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Excel2": {
+      "commandName": "Project",
+      "commandLineArgs": "0 \"D:\\Temp\\Test\\A1.xlsx\" \"D:\\Temp\\Test\\Z1.xlsx\" 100 "
+    }
+  }
+}
